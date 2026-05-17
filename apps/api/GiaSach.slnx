@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GiaSach.Api/GiaSach.Api.csproj" />
+    <Project Path="src/GiaSach.Application/GiaSach.Application.csproj" />
+    <Project Path="src/GiaSach.Domain/GiaSach.Domain.csproj" />
+    <Project Path="src/GiaSach.Infrastructure/GiaSach.Infrastructure.csproj" />
+  </Folder>
+</Solution>
